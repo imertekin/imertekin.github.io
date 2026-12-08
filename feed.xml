@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>İlkay Murat Ertekin</title>
+  <subtitle>Technical notes and experiments on agentic systems, harness design and evaluation.</subtitle>
+  <link rel="self" type="application/atom+xml" href="https://imertekin.com/feed.xml"/>
+  <link rel="alternate" type="text/html" href="https://imertekin.com/"/>
+  <id>https://imertekin.com/</id>
+  <updated>2026-11-01T00:00:00Z</updated>
+  <author>
+    <name>İlkay Murat Ertekin</name>
+    <uri>https://imertekin.com/</uri>
+  </author>
+
+  <entry>
+    <title>What the model was shown</title>
+    <link rel="alternate" type="text/html" href="https://imertekin.com/writing/what-the-model-was-shown/"/>
+    <id>https://imertekin.com/writing/what-the-model-was-shown/</id>
+    <published>2026-11-01T00:00:00Z</published>
+    <updated>2026-11-01T00:00:00Z</updated>
+    <summary>Notes from building a Mythic+ log coach on a 14B local model.</summary>
+  </entry>
+
+  <entry>
+    <title>I Turned My AI Planning Agent Into the Project’s Historian — And Made It Keep Receipts on Itself, Too</title>
+    <link rel="alternate" type="text/html" href="https://imertekin.com/writing/project-historian/"/>
+    <id>https://imertekin.com/writing/project-historian/</id>
+    <published>2026-09-01T00:00:00Z</published>
+    <updated>2026-09-01T00:00:00Z</updated>
+    <summary>This isn’t an AI memory system. It’s about making sure a decision, once made, actually reaches the place it’s needed next — a problem that will outlast whatever memory architecture is fashionable this year.</summary>
+  </entry>
+
+  <entry>
+    <title>Measure, don’t assume: seven assumptions that turned out wrong while building a small coding agent</title>
+    <link rel="alternate" type="text/html" href="https://imertekin.com/writing/measure-dont-assume/"/>
+    <id>https://imertekin.com/writing/measure-dont-assume/</id>
+    <published>2026-09-01T00:00:00Z</published>
+    <updated>2026-09-01T00:00:00Z</updated>
+    <summary>An interim note from an ongoing project.</summary>
+  </entry>
+</feed>
